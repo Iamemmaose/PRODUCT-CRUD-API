@@ -5,7 +5,7 @@ import errorHandler from "./middleware/errorHandler.js";
 
 const app = express();
 
-const PORT = process.env.PORT || 4040;
+const PORT = 4040;
 
 // Middleware to parse JSON request bodies
 app.use(express.json());
