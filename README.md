@@ -74,7 +74,7 @@ npm run dev
 The server runs at:
 
 ```text
-http://localhost:3000
+http://localhost:4040
 ```
 
 ## API Endpoints
