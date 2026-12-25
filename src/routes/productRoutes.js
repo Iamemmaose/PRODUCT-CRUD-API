@@ -1,13 +1,12 @@
 
-const express = require("express");
-
-const {
+import express from "express";
+import {
   createProduct,
   getAllProducts,
   getProductById,
   updateProduct,
   deleteProduct
-} = require("../controllers/productController");
+} from "../controllers/productController.js";
 
 const router = express.Router();
 
@@ -26,4 +25,4 @@ router.patch("/:id", updateProduct);
 // DELETE
 router.delete("/:id", deleteProduct);
 
-module.exports = router;
+export default router;

@@ -1,12 +1,11 @@
 
-const express = require("express");
-
-const productRoutes = require("./src/routes/productRoutes");
-const errorHandler = require("./src/middleware/errorHandler");
+import express from "express";
+import productRoutes from "./routes/productRoutes.js";
+import errorHandler from "./middleware/errorHandler.js";
 
 const app = express();
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 4040;
 
 // Middleware to parse JSON request bodies
 app.use(express.json());

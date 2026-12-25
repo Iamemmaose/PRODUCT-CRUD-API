@@ -1,5 +1,5 @@
 
-const { randomUUID } = require("node:crypto");
+import { randomUUID } from "node:crypto";
 
 // In-memory storage
 let products = [];
@@ -218,8 +218,7 @@ function deleteProduct(req, res) {
   });
 }
 
-// EXPORT FUNCTIONS
-module.exports = {
+export {
   createProduct,
   getAllProducts,
   getProductById,
