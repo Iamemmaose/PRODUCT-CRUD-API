@@ -50,7 +50,7 @@ product-crud-api/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Iamemmaose/PRODUCT-CRUD-API.git
+git clone (https://github.com/Iamemmaose/PRODUCT-CRUD-API.git)
 ```
 
 ### 2. Navigate into the project directory
