@@ -28,7 +28,7 @@ app.use("/api/products", productRoutes);
 app.use((req, res) => {
   res.status(404).json({
     success: false,
-    message: `Route not found: ${req.method} ${req.originalUrl}`
+    message: `Route not found: ${req.host}${req.originalUrl}`
   });
 });
 
